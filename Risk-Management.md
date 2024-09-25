@@ -57,3 +57,33 @@ Total Risk = Threats + Vulnerabilities + Asset Value
 Unfortunately, since some control methods carry their own risks, you may have to consider the _**control risk**_ that is introduced to a system after risk management efforts are implemented. 
 
 # Risk Treatment Strategies
+Risk Treatment: how to handle a risk once it is identified 
+
+Risk Register: a document that inventories all identified risks
+* Luckily, risk tracking can be automated using networking monitoring tools like Nagios, Zabbix, SolarWinds, and hundreds more. 
+* Note to self: think of the network monitoring done for DevOps or at previous internships. Tickets were made for incidents, and risks were noted in a singular document 
+
+Risk Treatment Strategies: 
+1. Acceptance/Tolerance
+2. Avoidance
+3. Assignment or Transference
+4. Reduction or Mitigation
+5. Rejecting or Ignoring
+> While some of these options appear better then others, the method chosen will depend on the severity of the risk and the resources an organization has to deal with the risk
+
+## Risk Acceptance
+Tolerating the risk may be the chosen course of action if the cost of the mitigation strategy greatly outweighs the possible cost of loss due to risk. 
+> This can be determined by **_Risk Appetite_** 
+
+## Risk Avoidance
+Similar to tolerance, except usually deterrents are implemented. These could look like auditing, security cameras, and security guards. The organization knows there is risk, but tries to scare aware threat actors from utilizing the vulnerabilities of that risk. 
+
+## Risk Transference
+Many organizations will outsource their risk costs to another organization. Purchasing **_insurance_** or **_outsourcing_** risk (third-party vendors) are common strategies. 
+> ie. Putting the blame and responsibilities on others 
+
+## Risk Mitigation
+This is implementing the safeguards, controls, and countermeasures needed to reduce the vulnerabilities of risks present in an organization. Considerations include **_financial_** impacts and the **_effectiveness_** of countermeasures. 
+
+## Ignoring Risk
+The absolute worst option. The organization opens itself up to punishments for negligence to take action. This is careless and unacceptable, no matter the circumstance. Don't be an ostrich. Don't put your head in the sand. 
