@@ -54,6 +54,6 @@ Residual Risk = Total risk – Controls gap
 Total Risk = Threats + Vulnerabilities + Asset Value
 ```
 
-Unfortunately, since some control methods carry their own risks, you may have to consider the **__control risk__** that is introduced to a system after risk management efforts are implemented. 
+Unfortunately, since some control methods carry their own risks, you may have to consider the _**control risk**_ that is introduced to a system after risk management efforts are implemented. 
 
 # Risk Treatment Strategies
