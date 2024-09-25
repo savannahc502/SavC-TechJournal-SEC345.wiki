@@ -39,6 +39,21 @@ Audit vs. Assessment:
 * Security Audit: a review of an organization's security controls, policies, and procedures against a set of expectations.
 * Security Assessment: a check to determine how resilient current security implementations are against threats.
 
-NIST published the NIST-800-30 "Guide for Conducting Risk Assessments" 
+NIST published the NIST-800-30 "Guide for Conducting Risk Assessments" for evaluating security implementations and identifying threats, vulnerabilities, impact, and likelihood of harm. There are _**five**_ main steps of the **_risk assessment process_**: 
+* **Step 1: Prepare for Assessment**
+* **Step 2: Conduct Assessment**
+* **Step 3: Communicate Results**
+* **Step 4: Maintain Assessment**
+
+## Inherent vs. Residual Risk
+_**Inherent risk**_ is the level of risk in a system before new risk management efforts are implemented. This is also known as initial or starting risk. _**Residual risk**_ are the risks that are still present after implementation of risk controls. _**Total risk**_ are the risks present if no safeguards are implemented after an assessment. 
+
+```
+Residual Risk = Total risk – Controls gap
+
+Total Risk = Threats + Vulnerabilities + Asset Value
+```
+
+Unfortunately, since some control methods carry their own risks, you may have to consider the **__control risk__** that is introduced to a system after risk management efforts are implemented. 
 
 # Risk Treatment Strategies
