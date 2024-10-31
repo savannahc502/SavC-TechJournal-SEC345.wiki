@@ -268,7 +268,7 @@ CCPA, DOL Cybersecurity Best Practices, EU Cybersecurity Act, GLBA & SOX, HIPAA,
   <ul>
     <li>PCI DSS is a security standard, not a law. However, compliance is mandated via contracts that merchants sign with the banks that handle the payment processing.</li>
      <ul> 
-       <li>Any business that handles card transactions or has access to cardholder data>/li>
+       <li>Any business that handles card transactions or has access to cardholder data</li>
      </ul>
    <li>PCI Security Standards Council upholds compliance</li>
    <li>Occurred in response to increasing credit card fraud in the 1990s, enacted in 2004</li>
