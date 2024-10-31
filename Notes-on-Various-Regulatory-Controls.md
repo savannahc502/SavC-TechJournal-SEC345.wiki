@@ -147,40 +147,55 @@ CCPA, DOL Cybersecurity Best Practices, EU Cybersecurity Act, GLBA & SOX, HIPAA,
 # EU Cybersecurity Act
 
 <details> 
-  <summary>History and Background</summary> 
-  Content
-</details>
-
-<details> 
-  <summary>General Description</summary> 
-  Content
+  <summary>History and Background + Description</summary> 
+  <ul>
+    <li>Before 2019, there were fragmented legislations and laws across the EU. The European Union Agency for Cybersecurity (ENISA) and the 2016 NIS Directive played a central role in cybersecurity governance.</li>
+    <li>Growing attacks and threats incentivized change</li>
+    <li>The EU Cybersecurity Act established an EU-wide cybersecurity certification that could be obtained by EU companies</li>
 </details>
 
 <details> 
   <summary>Who Must Comply</summary> 
-  Content
+  <ul>
+    <li>Compliance is a legal obligation, but certification is voluntary</li>
+    <li>Manufacturers and providers, importers, the commission, and member states are all encouraged to comply</li>
+    <li>Levels of the Cybersecurity Certification Framework</li>
+      <ul>
+         <li>Basic, Substantial, High</li>
+         <li>ENISA is now a permanent entity to oversee this</li>
+      </ul>
+  </ul>
 </details>
 
 <details> 
   <summary>Specific Controls</summary> 
-  Content
+  <ul>
+    <li>Cybersecurity Certification framework</li>
+    <li>Operational cooperation: the act encourages cross-country collaboration against cyber threats</li>
+  </ul>
 </details>
 
 <details> 
   <summary>Penalties</summary> 
-  Content
+  <ul>
+    <li>Enforcement mechanisms are done by the ENISA, but also country-specific organizations</li>
+       <ul>
+          <li>Germany Federal Network Agency</li>
+          <li>Netherlands Dutch Data Protection Authority (DPA)</li>
+          <li>NIS2 Directive 2024</li>
+       </ul>
+  </ul>
 </details>
 
 <details> 
-  <summary>Difficulty of Implementation</summary> 
-  Content
+  <summary>Drawbacks + Difficulty of Implementation</summary> 
+  Builds trust, provides clear standards, improves the overall strength of EU in the modern world
 </details>
 
 <details> 
-  <summary>Benefits and Drawbacks</summary> 
-  Content
+  <summary>Benefits</summary> 
+  Compliance complexity, resources and costs, standardization, supply chain 
 </details>
-
 
 
 # DOL Cybersecurity Best Practices
