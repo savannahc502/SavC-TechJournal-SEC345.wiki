@@ -318,37 +318,75 @@ CCPA, DOL Cybersecurity Best Practices, EU Cybersecurity Act, GLBA & SOX, HIPAA,
 
 <details> 
   <summary>History and Background</summary> 
-  Content
+  <ul>
+    <li>Introduced in March 2017</li>
+    <li>Created due to threats targeting financial institutions; To protect sensitive financial data within New York’s financial services industry.</li>
+    <li>Superintendent Maria Vullo of New York Department of Financial Services (NYDFS) & Governor Andrew Cuomo and NYDFS</li>
+  </ul>
 </details>
 
 <details> 
   <summary>General Description</summary> 
-  Content
+  <ul>
+    <li>Also known as 23 NYCRR 500,(New York Codes, Rules and Regulations)</li>
+    <li>Sets mandatory cybersecurity standards for financial service companies operating in New York.</li>
+    <li>Purpose: To reduce the risk of cyberattacks on the financial services sector, protecting both institutions and consumers.</li>
+    <li>Objectives: Establish a comprehensive cybersecurity framework that includes requirements like risk assessments, data protection measures, and incident response protocols.</li>
 </details>
 
 <details> 
   <summary>Who Must Comply</summary> 
-  Content
+  <ul>
+    <li>Banks, Insurance companies, Mortgage companies, Financial service providers regulated by NYDFS</li>
+    <li>Affected Industries: Financial services, Insurance, Investment, Lending</li>
 </details>
 
 <details> 
   <summary>Specific Controls</summary> 
-  Content
+  <ul>
+    <li>Risk Assessments</li>
+    <li>Encryption Requirements</li>
+    <li>Penetration Testing</li>
+    <li>Multi-Factor Authentication</li>
+ </ul>
+</details>
+
+<details> 
+  <summary>Loopholes</summary> 
+  In some areas, the CISO can authorize not implementing a security control, while still being compliant with the NYDFS: Encrypting non-public data, MFA, Application Security
 </details>
 
 <details> 
   <summary>Penalties</summary> 
-  Content
+  <ul>
+    <li>Specific financial penalties were not disclosed and these regulations were not acted on for several years after the regulations’ existence</li>
+    <li>However, after a couple years, New York State filed against the American Title Insurance Company, which settled for 1 million dollars</li>
+    <li>After this filing, New York State is now a lot more comfortable enforcing their penalties, with amounts ranging from 1-3 million dollars</li>
 </details>
 
 <details> 
   <summary>Difficulty of Implementation</summary> 
-  Content
+  <ul>
+    <li>Complexity & Technicality: Breadth and the technical language of the document</li>
+    <li>Resource Intensive: Financial, personnel, and ongoing updates or trainings</li>
+    <li>Regulation Updates: NYDFS continuously updates its requirements</li>
 </details>
 
 <details> 
-  <summary>Benefits and Drawbacks</summary> 
-  Content
+  <summary>Benefits</summary> 
+  <ul>
+    <li>Enhanced Security: Mandates a proactive cybersecurity posture, including risk assessments, incident response plans, and continuous monitoring.</li>
+    <li>Improved Accountability and Governance: Controls require that the CISO and senior leadership have oversight</li>
+    <li>Standardization Across Financial Services: Acts as an initial benchmark for cybersecurity</li>
+</details>
+
+<details> 
+  <summary>Drawbacks</summary> 
+  <ul>
+    <li>Cost Barrier for Small Institutions: Compliance requirements, include surveillance, multi-factor identification, and audits, can be prohibitively expensive, limiting competition.</li>
+    <li>Administrative Burden: Extensive documentation, regular audits, and annual attestations can shift focus from risk management to mere compliance.</li>
+    <li>Dynamic Regulatory Demands: Constantly evolving standards pose financial and operational challenges</li>
+   </ul>
 </details>
 
 
