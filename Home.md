@@ -3,6 +3,8 @@ Welcome to the SavC-TechJournal-SEC345 wiki! This chronicles my labs and notes f
 
 ***
 ## Weeks 1-5 Notes
+[[Article Notes: "Information Governance: It's a Duty and It's Smart Business]] 
+
 [[Types of Bias in Information]]
 
 [[Risk Management]]
