@@ -264,38 +264,53 @@ CCPA, DOL Cybersecurity Best Practices, EU Cybersecurity Act, GLBA & SOX, HIPAA,
 # PCI DSS
 
 <details> 
-  <summary>History and Background</summary> 
-  Content
-</details>
-
-<details> 
-  <summary>General Description</summary> 
-  Content
-</details>
-
-<details> 
-  <summary>Who Must Comply</summary> 
-  Content
+  <summary>History and Background + Description + Who Must Comply</summary> 
+  <ul>
+    <li>PCI DSS is a security standard, not a law. However, compliance is mandated via contracts that merchants sign with the banks that handle the payment processing.</li>
+     <ul> 
+       <li>Any business that handles card transactions or has access to cardholder data>/li>
+     </ul>
+   <li>PCI Security Standards Council upholds compliance</li>
+   <li>Occurred in response to increasing credit card fraud in the 1990s, enacted in 2004</li>
+   <li>Many versions have been introduced throughout the years to keep up with emerging technologies</li>
 </details>
 
 <details> 
   <summary>Specific Controls</summary> 
-  Content
+  Methods that are highlighted:
+    <ul>
+       <li>Protect stored cardholder data</li>
+       <li>Encrypt transmission of cardholder data across</li>
+       <li>Protect systems against malware and regularly update security programs</li>
+       <li>Develop and maintain systems and applications</li>
+       <li>Restrict access to cardholder data</li>
+       <li>Identify and authenticate access</li>
+       <li>Restrict physical access to cardholder data</li>
+       <li>Track and monitor access to network resources</li>
+       <li>Regularly test security processes</li>
+       <li>Maintain policies addressing infosec</li>
+    </ul>
 </details>
 
 <details> 
   <summary>Penalties</summary> 
-  Content
+  Fines of $5-100K, Legal costs, unemployment (punishment for negligence), transaction fee increases, loss of trust
 </details>
 
 <details> 
-  <summary>Difficulty of Implementation</summary> 
-  Content
+  <summary>Drawbacks + Difficulty of Implementation</summary> 
+  <ul>
+    <li>Difficult: scale, encrypting, vulnerability determination</li>
+    <li>Weaknesses: complexity, evolving threats, costs</li>
+  </ul>
 </details>
 
 <details> 
-  <summary>Benefits and Drawbacks</summary> 
-  Content
+  <summary>Benefits</summary> 
+  <ul>
+    <li>Easy: stronger controls on existing security, recording policies, not using open channels</li>
+    <li>Benefits: protects consumers, industry standards</li>
+  </ul>
 </details>
 
 
