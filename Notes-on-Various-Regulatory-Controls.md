@@ -84,37 +84,62 @@ CCPA, DOL Cybersecurity Best Practices, EU Cybersecurity Act, GLBA & SOX, HIPAA,
 
 <details> 
   <summary>History and Background</summary> 
-  Content
+  <ul>
+    <li>Consumer Privacy Act started when a group of people filed a ballot initiative in 2017</li>
+    <li>A similar bill was introduced by Assemblymember Ed Chau in 2018</li>
+      <ul>
+         <li>Passed in February 2018</li>
+      </ul>
+
 </details>
 
 <details> 
   <summary>General Description</summary> 
-  Content
+  <ul>
+    <li>Aims to protect the PII of California residents</li>
+       <ul>
+          <li>Right to know what data is collected, what is being done with the data, the right to have collected data deleted, and opt-out of data selling</li>
+          <li>Non-discretion clause so consumers who enact CCPA rights are not treated differently</li>
+
 </details>
 
 <details> 
   <summary>Who Must Comply</summary> 
-  Content
+  <ul>
+    <li>All companies that conduct business in California must comply if any of the below apply:</li>
+       <ul>
+          <li>GAR > $25 million</li>
+          <li>Buy or sell PII of 100,000 or more CA residents</li>
+          <li>Derive more than 50% of revenue from CA residents</li>
+       </ul>
 </details>
 
 <details> 
   <summary>Specific Controls</summary> 
-  Content
+  In order to be compliant, companies must adhere to standards of informing their customers of how their data is handled, their rights, and the ability to exercise their rights
 </details>
 
 <details> 
   <summary>Penalties</summary> 
-  Content
+  <ul>
+    <li>The CA Attorney General’s office is responsible for enforcing and issuing penalties</li>
+       <ul>
+          <li>Unintentional Violations: Up to $2,500</li>
+          <li>Intentional Violations: Up to $7,500</li>
+          <li>Consumer Lawsuits: Up to $750</li>
+       </ul>
+  </ul>
 </details>
 
 <details> 
-  <summary>Difficulty of Implementation</summary> 
-  Content
-</details>
+  <summary>Benefits and Drawbacks + Difficulty of Implementation</summary> 
+    <ul>
+      <li>Benefits: Gives the consumer control, promotes transparency, encourages stronger security, boosts company reputation</li>
+      <li>Weaknesses: Only applies to CA businesses, does not apply to nonprofits/government/financial institutions, businesses can make their forms confusing for the consumer</li>
+    </ul>
 
-<details> 
-  <summary>Benefits and Drawbacks</summary> 
-  Content
+![image](https://github.com/user-attachments/assets/a3ba1f7d-3254-4186-a42c-9216f2f8f597)
+
 </details>
 
 
