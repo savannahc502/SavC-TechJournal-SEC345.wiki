@@ -44,17 +44,38 @@ CCPA, DOL Cybersecurity Best Practices, EU Cybersecurity Act, GLBA & SOX, HIPAA,
 
 <details> 
   <summary>Penalties</summary> 
-  Content
+  <ul>
+     <li>Enforcements:</li>
+        <ul>
+           <li>GLBA: Enforced by FTC</li>
+               <ul>         
+                  <li>Institutions in violation can receive $100,000 fines per violation</li>
+                  <li>Individuals can receive $10,000 fines per violation</li>
+                  <li>Individuals can receive prison sentences of up to 5 years</li>
+              </ul>
+           <li>SOX: Enforced by SEC</li>
+              <ul>
+                  <li>Can keep individuals who have violated SOX from holding important positions within companies</li>
+                  <li>Can remove companies from stock exchanges</li>
+              </ul>
+
 </details>
 
 <details> 
-  <summary>Difficulty of Implementation</summary> 
-  Content
+  <summary>Benefits</summary> 
+  <ul>
+    <li>SOX: Heightened Investor Confidence in Financial Disclosures, Lowers Incentive for Corporate Fraud, Improves Cybersecurity, Protects Whistleblowers</li>
+    <li>GLBA: Financial Holding Companies (FHCs),  Improved Company-Consumer Relations, Better Collaboration within the Finance Industry</li>
+
 </details>
 
 <details> 
-  <summary>Benefits and Drawbacks</summary> 
-  Content
+  <summary>Difficulty of Implementation + Drawbacks</summary> 
+  <ul>
+    <li>SOX: High Cost, resources</li>
+    <li>GLBA: Riskier Financial Practices, 2008 Financial Crisis, separation of banking</li>
+  </ul>
+
 </details>
 
 
