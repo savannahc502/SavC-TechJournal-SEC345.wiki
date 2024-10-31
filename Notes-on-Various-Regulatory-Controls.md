@@ -394,39 +394,49 @@ CCPA, DOL Cybersecurity Best Practices, EU Cybersecurity Act, GLBA & SOX, HIPAA,
 
 <details> 
   <summary>History and Background</summary> 
-  Content
+  <ul>
+   <li>The Health Insurance Portability and Accountability Act 1996</li>
+   <li>The U.S. Congress enacted it with support from the healthcare industry</li>
 </details>
 
 <details> 
   <summary>General Description</summary> 
-  Content
+  <li>HIPAA was enacted with the goal of improving health insurance continuity, combating fraud, and protecting the private information of healthcare patients.</li>
+  <li>HIPAA forbids unauthorized access to patient health data</li>
 </details>
 
 <details> 
   <summary>Who Must Comply</summary> 
-  Content
+  <li>"Covered entities" are healthcare providers, health care insurance companies, and other health related services</li>
+  <li>Applies to "business associates," aka people who handle the data.</li>
 </details>
 
 <details> 
   <summary>Specific Controls</summary> 
-  Content
+  <ul>
+   <li>Privacy, security, and breach notifications rules</li>
+   <li>Enforces strict privacy rights for patients</li>
 </details>
 
 <details> 
   <summary>Penalties</summary> 
-  Content
+  <li>Finacial penalties vary based on the level of non-compliance or negligence, up to $1.5 million per violation</li>
+  <li>Enforced by HHS and OCR</li>
 </details>
 
 <details> 
   <summary>Difficulty of Implementation</summary> 
-  Content
+  <li>Implementing technical controls and regular risk assessments can be difficult due to resource requirements</li>
+  <li>More difficult for small organizations to follow</li>
+  <li>Penalties can apply even if the attack was unavoidable (insider threats, malware)</li>
 </details>
 
 <details> 
   <summary>Benefits and Drawbacks</summary> 
-  Content
+  <ul>
+   <li>Benefits: Protects consumer data and has penalties to enforce policies</li>
+   <li>Drawbacks: Complex and costly, makes sharing data between providers more difficult</li>
 </details>
-
 
 
 # GDPR
