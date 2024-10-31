@@ -1,5 +1,7 @@
 Notes from the article [Information Governance: It’s a Duty and It’s Smart Business](https://scholarship.richmond.edu/cgi/viewcontent.cgi?referer=&httpsredir=1&article=1381&context=jolt), published in Volume 19 Issue 4 of the Richmond Journal of Law and Technology. 
 
+***
+
 Priority of Senior Management: 
 * An interdisciplinary information governance program should be a priority to help minimize risks in a modern-technology climate, improve efficiency, and reduce operational costs.
 
