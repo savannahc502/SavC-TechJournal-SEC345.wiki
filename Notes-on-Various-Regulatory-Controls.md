@@ -187,37 +187,62 @@ CCPA, DOL Cybersecurity Best Practices, EU Cybersecurity Act, GLBA & SOX, HIPAA,
 
 <details> 
   <summary>History and Background</summary> 
-  Content
+  <ul>
+    <li>Department of Labor (DOL) Cybersecurity Best Practices</li>
+    <li>Guideline that sets security requirements</li>
+    <li>Released on April 21st, 2021</li>
+  </ul>
+
 </details>
 
 <details> 
   <summary>General Description</summary> 
-  Content
+  Provides guidelines for ERISA-covered plans (Employee Retirement Income Security Act) to help mitigate cybersecurity risks. This is not legally binding, but provides guidlines. 
 </details>
 
 <details> 
   <summary>Who Must Comply</summary> 
-  Content
+  <ul>
+     <li>Applies to those in ERISA (Employee Retirement Income Security Act of 1974)</li>
+     <li>Health Insurance, Welfare, Pensions, 401K</li>
+     <li>Not legally binding, but guidelines</li>
+  </ul>
 </details>
 
 <details> 
   <summary>Specific Controls</summary> 
-  Content
+  <ul>
+    <li>Split into three different pieces</li>
+       <ul>
+          <li>Clear and Documented Cybersecurity Plan</li>
+             <ul>
+               <li>Identify, Protect, Detect/Respond, Recover, Disclose, Restore</li>
+             </ul>
+          <li>Third Part Audits and Risk Assessments</li>
+          <li>Encrypt Sensitive data</li>
+             <ul>
+              <li>Encryption keys, message authentication, hashing</li>
+             </ul>
+       </ul>
 </details>
 
 <details> 
   <summary>Penalties</summary> 
-  Content
+  <ul>
+    <li>Fines up to $100,000 under GLBA</li>
+    <li>HIPAA can up to $50,000</li>
 </details>
 
 <details> 
-  <summary>Difficulty of Implementation</summary> 
-  Content
+  <summary>Benefits</summary> 
+  Structured and documented, clear roles and responsibilities, strong access controls, audits of third parties, awareness training requirements, incident response procedures
 </details>
 
 <details> 
-  <summary>Benefits and Drawbacks</summary> 
-  Content
+  <summary>Drawbacks + Difficulty of Implementation</summary> 
+  <ul>
+    <li>Expensive financially and manpower</li>
+    <li>Resource intensive, complexity, constant updates, training, managing third parties.</li>
 </details>
 
 
