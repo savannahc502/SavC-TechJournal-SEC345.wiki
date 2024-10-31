@@ -390,7 +390,7 @@ CCPA, DOL Cybersecurity Best Practices, EU Cybersecurity Act, GLBA & SOX, HIPAA,
 </details>
 
 
-# HIPPA
+# HIPAA
 
 <details> 
   <summary>History and Background</summary> 
