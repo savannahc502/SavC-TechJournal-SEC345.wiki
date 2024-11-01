@@ -446,7 +446,7 @@ CCPA, DOL Cybersecurity Best Practices, EU Cybersecurity Act, GLBA & SOX, HIPAA,
   <ul>
    <il>Enacted in 2016, came into effect in 2018
    <il>Synchronizes data protection laws across the EU for simplicity<il>
-  <ul>
+  </ul>
 </details>
 
 <details> 
