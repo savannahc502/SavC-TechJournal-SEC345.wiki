@@ -443,35 +443,55 @@ CCPA, DOL Cybersecurity Best Practices, EU Cybersecurity Act, GLBA & SOX, HIPAA,
 
 <details> 
   <summary>History and Background</summary> 
-  Content
+  <ul>
+   <il>Enacted in 2016, came into effect in 2018
+   <il>Synchronizes data protection laws across the EU for simplicity<il>
+  <ul>
 </details>
 
 <details> 
   <summary>General Description</summary> 
-  Content
+  <ul>
+   <il>GDPR governs how companies must handle and protect the personal data of all EU citizens. There is a focus on transparency and privacy rights.</il>
+  </ul>
 </details>
 
 <details> 
   <summary>Who Must Comply</summary> 
-  Content
+  <ul>
+    <il>Any organization (EU or non-EU) that handles the data of any EU citizen</il>
+  </ul>
 </details>
 
 <details> 
   <summary>Specific Controls</summary> 
-  Content
+  <ul>
+    <il>Minimizing data and how long it is stored</il>
+    <il>Secure data from unauthorized use or access</il>
+    <il>Data protection officers (DPO) may be needed in some cases to help ensure compliance</il>
+  </ul>
 </details>
 
 <details> 
   <summary>Penalties</summary> 
-  Content
+  <ul>
+    <il>Fines up to €20 million or 4% of annual global revenue, whichever is higher</il>
+  </ul>
 </details>
 
 <details> 
-  <summary>Difficulty of Implementation</summary> 
-  Content
+  <summary>Drawbacks + Difficulty of Implementation</summary> 
+  <ul>
+    <il>Difficult to prove a company is upholding accountability</il>
+    <il>The regulation is long and has many requirements</il>
+    <il>Can be difficult to hold international companies accountable</il>
+  </ul>
 </details>
 
 <details> 
-  <summary>Benefits and Drawbacks</summary> 
-  Content
+  <summary>Benefits</summary> 
+  <ul>
+    <il>Protects consumers and holds companies accountable</il>
+    <il>Synchronizes EU laws across country boundaries</il>
+  </ul>
 </details>
