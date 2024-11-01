@@ -443,41 +443,41 @@ CCPA, DOL Cybersecurity Best Practices, EU Cybersecurity Act, GLBA & SOX, HIPAA,
 
 <details> 
   <summary>History and Background</summary> 
-   <il>Enacted in 2016, came into effect in 2018</il>
-   <il>Synchronizes data protection laws across the EU for simplicity</il>
+   <li>Enacted in 2016, came into effect in 2018</li>
+   <li>Synchronizes data protection laws across the EU for simplicity</li>
 </details>
 
 <details> 
   <summary>General Description</summary> 
-   <il>GDPR governs how companies must handle and protect the personal data of all EU citizens. There is a focus on transparency and privacy rights.</il>
+   <li>GDPR governs how companies must handle and protect the personal data of all EU citizens. There is a focus on transparency and privacy rights.</li>
 </details>
 
 <details> 
   <summary>Who Must Comply</summary>
-    <il>Any organization (EU or non-EU) that handles the data of any EU citizen</il>
+    <li>Any organization (EU or non-EU) that handles the data of any EU citizen</li>
 </details>
 
 <details> 
   <summary>Specific Controls</summary> 
-    <il>Minimizing data and how long it is stored</il>
-    <il>Secure data from unauthorized use or access</il>
-    <il>Data protection officers (DPO) may be needed in some cases to help ensure compliance</il>
+    <li>Minimizing data and how long it is stored</li>
+    <li>Secure data from unauthorized use or access</li>
+    <li>Data protection officers (DPO) may be needed in some cases to help ensure compliance</li>
 </details>
 
 <details> 
   <summary>Penalties</summary> 
-    <il>Fines up to €20 million or 4% of annual global revenue, whichever is higher</il>
+    <li>Fines up to €20 million or 4% of annual global revenue, whichever is higher</li>
 </details>
 
 <details> 
   <summary>Drawbacks + Difficulty of Implementation</summary> 
-    <il>Difficult to prove a company is upholding accountability</il>
-    <il>The regulation is long and has many requirements</il>
-    <il>Can be difficult to hold international companies accountable</il>
+    <li>Difficult to prove a company is upholding accountability</li>
+    <li>The regulation is long and has many requirements</li>
+    <li>Can be difficult to hold international companies accountable</li>
 </details>
 
 <details> 
   <summary>Benefits</summary> 
-    <il>Protects consumers and holds companies accountable</il>
-    <il>Synchronizes EU laws across country boundaries</il>
+    <li>Protects consumers and holds companies accountable</li>
+    <li>Synchronizes EU laws across country boundaries</li>
 </details>
